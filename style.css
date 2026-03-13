@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>White Ridge Reactor Display</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="reactor-display">
+    <div class="counter" id="counter1">000000</div>
+    <div class="counter" id="counter2">000000</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
